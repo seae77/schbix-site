@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schbix social card">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="72" y="70" width="1056" height="490" rx="24" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="108" y="110" width="92" height="92" rx="20" fill="#0E1726"/>
+  <path d="M154 129L180 144V174L154 190L128 174V144L154 129Z" fill="#F4F7FB"/>
+  <path d="M154 143L169 152V169L154 178L139 169V152L154 143Z" fill="#0E1726"/>
+  <path d="M154 143V129L180 144L169 152Z" fill="#D97706"/>
+  <text x="232" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="620" fill="#0E1726">Schbix</text>
+  <text x="232" y="188" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="520" fill="#475569">Ontology-native knowledge infrastructure</text>
+  <text x="108" y="315" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="620" fill="#0E1726">Turn enterprise complexity into commercial advantage.</text>
+  <text x="108" y="374" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#475569">Semantic architectures for revenue certainty in complex businesses.</text>
+  <g transform="translate(108 445)">
+    <rect width="300" height="54" rx="10" fill="#0E1726"/>
+    <text x="24" y="35" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="720" fill="#FFFFFF">Make meaning executable.</text>
+  </g>
+  <g transform="translate(784 375)">
+    <path d="M140 0L268 74V222L140 296L12 222V74L140 0Z" fill="#0E1726"/>
+    <path d="M140 42L232 95V201L140 254L48 201V95L140 42Z" fill="#F4F7FB"/>
+    <path d="M140 88L192 118V178L140 208L88 178V118L140 88Z" fill="#0E1726"/>
+    <path d="M140 88V42L232 95L192 118Z" fill="#D97706"/>
+  </g>
+</svg>
