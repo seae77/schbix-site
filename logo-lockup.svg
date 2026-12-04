@@ -1,0 +1,8 @@
+<svg width="650" height="210" viewBox="0 0 650 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schbix logo lockup">
+  <rect x="32" y="43" width="124" height="124" rx="24" fill="#0E1726"/>
+  <path d="M94 64L130 85V126L94 147L58 126V85L94 64Z" fill="#F4F7FB"/>
+  <path d="M94 82L114 94V117L94 129L74 117V94L94 82Z" fill="#0E1726"/>
+  <path d="M94 82V64L130 85L114 94Z" fill="#D97706"/>
+  <text x="196" y="116" fill="#0E1726" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="620">Schbix</text>
+  <text x="200" y="150" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500">ontology-native knowledge infrastructure</text>
+</svg>
