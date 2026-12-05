@@ -1,4 +1,4 @@
-<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schbix: Make AI agents safe enough to touch real operations.">
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schbix: Your business, modelled once.">
   <rect width="1200" height="630" fill="#F6F5F0"/>
   <rect x="0" y="0" width="1200" height="8" fill="#111315"/>
   <rect x="80" y="76" width="64" height="64" rx="7" fill="#111315"/>
@@ -8,8 +8,8 @@
   <text x="168" y="108" font-family="'IBM Plex Sans', Arial, Helvetica, sans-serif" font-size="30" font-weight="600" letter-spacing="5" fill="#111315">SCHBIX</text>
   <text x="169" y="134" font-family="'IBM Plex Mono', Consolas, monospace" font-size="17" fill="#3D434A">Verifiable AI for business systems</text>
   <text font-family="'IBM Plex Sans', Arial, Helvetica, sans-serif" font-size="66" font-weight="600" letter-spacing="-1" fill="#111315">
-    <tspan x="80" y="300">Make AI agents safe enough</tspan>
-    <tspan x="80" y="380">to touch real operations.</tspan>
+    <tspan x="80" y="300">Your business,</tspan>
+    <tspan x="80" y="380">modelled once.</tspan>
   </text>
   <text x="80" y="450" font-family="'IBM Plex Sans', Arial, Helvetica, sans-serif" font-size="26" fill="#3D434A">Typed models, deterministic checks, and writes only under a person's grant.</text>
   <rect x="80" y="520" width="1040" height="1" fill="#D5D1C7"/>
