@@ -1,6 +1,6 @@
-<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schbix aperture mark">
-  <rect width="128" height="128" rx="24" fill="#0E1726"/>
-  <path d="M64 26L100 47V88L64 109L28 88V47L64 26Z" fill="#F4F7FB"/>
-  <path d="M64 44L84 56V79L64 91L44 79V56L64 44Z" fill="#0E1726"/>
-  <path d="M64 44V26L100 47L84 56Z" fill="#D97706"/>
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schbix mark">
+  <rect width="128" height="128" rx="14" fill="#111315"/>
+  <path d="M64 26L100 47V88L64 109L28 88V47L64 26Z" fill="#F6F5F0"/>
+  <path d="M64 44L84 56V79L64 91L44 79V56L64 44Z" fill="#111315"/>
+  <path d="M64 44V26L100 47L84 56Z" fill="#C23B22"/>
 </svg>
