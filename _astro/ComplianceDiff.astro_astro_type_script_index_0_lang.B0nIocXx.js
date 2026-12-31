@@ -1,0 +1,1 @@
+for(let e of document.querySelectorAll(`[data-diff]`)){let t=e.querySelector(`.diff-controls`),n=e.querySelector(`[data-diff-run]`);t&&n&&(e.classList.add(`is-pending`),t.hidden=!1,n.addEventListener(`click`,()=>{e.classList.remove(`is-pending`,`is-running`),e.offsetWidth,e.classList.add(`is-running`)}))}
